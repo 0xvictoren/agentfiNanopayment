@@ -1,0 +1,23 @@
+// {
+//  "compilerOptions": {
+  //  "target": "ES2022",
+    //"module": "ESNext",
+   // "moduleResolution": "bundler",
+   // "strict": true,
+   // "esModuleInterop": true,
+   // "skipLibCheck": true,
+   // "types": ["node"]
+  //}
+//}
+
+cat <<'EOF' > tsconfig.json
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "types": ["node"]
+  }
+}
+EOF
